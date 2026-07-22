@@ -1,0 +1,51 @@
+# === 대용량 파일: 원본은 로컬 보존, GitHub에서는 제외 ===
+
+# 모델 가중치 / 체크포인트
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# 압축 파일 (대회 제공 데이터·제출물·결과)
+*.zip
+
+# 백업 파일
+*.bak
+
+# 대회 공식 과제 설명 PDF (제3자 자료 — 필요시 개별 커밋)
+과제 설명.pdf
+
+# 영상
+*.mp4
+*.avi
+*.mov
+
+# 학습 실행 산출물 디렉터리 (train_src 코드는 유지 — 언더스코어)
+train-*/
+retrain_*/
+checkpoints/
+
+# 라벨링 원본 이미지·라벨 데이터셋 (대용량)
+labeling/
+cj_pose_B/images/
+cj_pose_B/labels/
+assignment1/dataset/train/
+assignment1/dataset/test/
+
+# === 파이썬 ===
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# === OS / IDE ===
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 대회 제공 자료 (공개 불가)
+assignment1/
+*미래기술챌린지*.pdf
+src/calibration.json

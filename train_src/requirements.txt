@@ -1,0 +1,6 @@
+ultralytics==8.4.52
+torch
+opencv-python
+numpy
+scikit-learn
+onnx
